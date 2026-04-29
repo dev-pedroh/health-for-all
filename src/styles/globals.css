@@ -1,0 +1,146 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --radius: 0.625rem;
+
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.147 0.004 49.25);
+
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.147 0.004 49.25);
+
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.147 0.004 49.25);
+
+  --primary: oklch(0.216 0.006 56.043);
+  --primary-foreground: oklch(0.985 0.001 106.423);
+
+  --secondary: oklch(0.97 0.001 106.424);
+  --secondary-foreground: oklch(0.216 0.006 56.043);
+
+  --muted: oklch(0.97 0.001 106.424);
+  --muted-foreground: oklch(29.23% 0 0);
+
+  --accent: oklch(0.97 0.001 106.424);
+  --accent-foreground: oklch(0.216 0.006 56.043);
+
+  --destructive: oklch(0.577 0.245 27.325);
+
+  --border: oklch(0.923 0.003 48.717);
+  --input: oklch(0.923 0.003 48.717);
+  --ring: oklch(0.709 0.01 56.259);
+
+  --full-life-900: oklch(0.5 0.22 131.45);
+  --full-life-800: oklch(0.57 0.21 131.45);
+  --full-life-700: oklch(0.63 0.19 131.45);
+  --full-life-500: oklch(0.72 0.128 130.41);
+  --full-life-300: oklch(0.8 0.071 129.72);
+  --full-life-100: oklch(0.89 0.033 128.57);
+
+  --total-life-900: oklch(0.46 0.142 223.5);
+  --total-life-800: oklch(0.55 0.136 222.9);
+  --total-life-700: oklch(0.64 0.129 222.38);
+  --total-life-500: oklch(0.77 0.103 213.4);
+  --total-life-300: oklch(0.87 0.064 217.7);
+  --total-life-100: oklch(0.87 0.064 217.7);
+
+  --present-life-900: oklch(0.47 0.21 51.8);
+  --present-life-800: oklch(0.58 0.22 52.4);
+  --present-life-700: oklch(0.69 0.231 52.79);
+  --present-life-500: oklch(0.75 0.165 50.51);
+  --present-life-300: oklch(0.81 0.104 48.77);
+  --present-life-100: oklch(0.88 0.049 46.64);
+
+  --plus-life-900: oklch(0.36 0.205 329.5);
+  --plus-life-800: oklch(0.44 0.215 328.9);
+  --plus-life-700: oklch(0.51 0.216 328.48);
+  --plus-life-500: oklch(0.73 0.066 327.88);
+  --plus-life-300: oklch(0.83 0.034 325.88);
+  --plus-life-100: oklch(0.91 0.015 323.94);
+
+  --background-main: oklch(0.94 0 0);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-full-life-900: var(--full-life-900);
+  --color-full-life-800: var(--full-life-800);
+  --color-full-life-700: var(--full-life-700);
+  --color-full-life-500: var(--full-life-500);
+  --color-full-life-300: var(--full-life-300);
+  --color-full-life-100: var(--full-life-100);
+
+  --color-total-life-900: var(--total-life-900);
+  --color-total-life-800: var(--total-life-800);
+  --color-total-life-700: var(--total-life-700);
+  --color-total-life-500: var(--total-life-500);
+  --color-total-life-300: var(--total-life-300);
+  --color-total-life-100: var(--total-life-100);
+
+  --color-present-life-900: var(--present-life-900);
+  --color-present-life-800: var(--present-life-800);
+  --color-present-life-700: var(--present-life-700);
+  --color-present-life-500: var(--present-life-500);
+  --color-present-life-300: var(--present-life-300);
+  --color-present-life-100: var(--present-life-100);
+
+  --color-plus-life-900: var(--plus-life-900);
+  --color-plus-life-800: var(--plus-life-800);
+  --color-plus-life-700: var(--plus-life-700);
+  --color-plus-life-500: var(--plus-life-500);
+  --color-plus-life-300: var(--plus-life-300);
+  --color-plus-life-100: var(--plus-life-100);
+
+  --color-background-main: var(--background-main);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background-main text-foreground;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}

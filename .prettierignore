@@ -1,0 +1,10 @@
+cache
+.cache
+package.json
+package-lock.json
+public
+CHANGELOG.md
+dist
+node_modules
+build
+.contentlayer
